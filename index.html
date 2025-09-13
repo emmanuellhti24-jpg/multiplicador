@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multiplicador</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container" role="main">
+    <h1>Multiplicador</h1>
+    <p>Ingresa dos números para calcular su producto.</p>
+    <form id="form-multiplicar" autocomplete="off" novalidate>
+      <div class="field-group">
+        <label for="numeroA">Número A</label>
+        <input id="numeroA" name="numeroA" type="number" step="any" inputmode="decimal" required placeholder="Ej: 3.5" />
+      </div>
+      <div class="field-group">
+        <label for="numeroB">Número B</label>
+        <input id="numeroB" name="numeroB" type="number" step="any" inputmode="decimal" required placeholder="Ej: 2" />
+      </div>
+      <button type="submit" id="btnCalcular">Multiplicar</button>
+      <button type="reset" class="secondary" id="btnLimpiar">Limpiar</button>
+      <p id="mensaje" class="mensaje hidden" role="alert"></p>
+    </form>
+    <section id="resultadoSection" aria-live="polite" class="resultado hidden">
+      <h2>Resultado</h2>
+      <output id="resultado" for="numeroA numeroB">—</output>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
